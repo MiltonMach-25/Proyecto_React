@@ -1,0 +1,222 @@
+/* --- Contenedor principal --- */
+.perfil-container {
+  background: linear-gradient(135deg, #e0f7fa, #b2ebf2);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Poppins", sans-serif;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* --- Tarjeta de perfil --- */
+.perfil-info {
+  background-color: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+  padding: 20px;
+  width: 100%;
+  max-width: 400px;  /* Tarjeta más pequeña */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;  /* Espaciado más pequeño */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.perfil-info:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* --- Foto de perfil --- */
+.perfil-foto {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.perfil-foto h2 {
+  font-size: 1.4rem;  /* Tamaño de fuente más pequeño */
+  color: #004d40;
+  font-weight: 700;
+}
+
+.perfil-img {
+  width: 110px;  /* Tamaño más pequeño */
+  height: 110px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #00bfa5;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.perfil-img:hover {
+  border-color: #004d40;
+  transform: scale(1.1);
+}
+
+.perfil-file-input {
+  font-size: 0.85rem;
+  color: #00695c;
+  margin-top: 5px;
+  cursor: pointer;
+}
+
+/* --- Datos del perfil --- */
+.perfil-datos {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+}
+
+.perfil-datos label {
+  font-weight: 600;
+  color: #004d40;
+  font-size: 1rem;
+  margin-bottom: 3px;
+  display: block;
+  text-align: center;  /* Centrado de las etiquetas */
+}
+
+/* Estilo de los campos de entrada (input, textarea) */
+.perfil-datos input,
+.perfil-textarea {
+  padding: 10px;
+  font-size: 0.9rem;  /* Fuente más pequeña */
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  background-color: #f6f6f6;
+  color: #333;
+  transition: all 0.3s ease;
+  width: 100%;
+  text-align: center;  /* Centrado del texto dentro del input */
+}
+
+.perfil-datos input:focus,
+.perfil-textarea:focus {
+  border-color: #00bfa5;
+  background-color: #e0f2f1;
+  outline: none;
+}
+
+/* --- Botones --- */
+.guardar-btn,
+.volver-btn,
+.eliminar-btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100%;
+  max-width: 180px;  /* Botones más pequeños */
+  font-weight: 600;
+  font-size: 0.9rem;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+  margin-top: 10px;
+}
+
+.guardar-btn {
+  background-color: #00bfa5;
+  color: white;
+}
+
+.guardar-btn:hover {
+  background-color: #009688;
+  transform: translateY(-1px);
+}
+
+.volver-btn {
+  background-color: #ff7043;
+  color: white;
+}
+
+.volver-btn:hover {
+  background-color: #e64a19;
+  transform: translateY(-1px);
+}
+
+.eliminar-btn {
+  background-color: #d32f2f;
+  color: white;
+}
+
+.eliminar-btn:hover {
+  background-color: #b71c1c;
+  transform: translateY(-2px);
+}
+
+/* --- Mensajes de error y éxito --- */
+.error-message,
+.success-message {
+  font-size: 0.9rem;
+  text-align: center;
+  margin-top: 10px;
+}
+
+.error-message {
+  color: #d32f2f;
+}
+
+.success-message {
+  color: #2e7d32;
+}
+
+/* --- Responsivo --- */
+@media (max-width: 480px) {
+  .perfil-info {
+    padding: 20px;
+    gap: 15px;
+  }
+
+  .perfil-foto h2 {
+    font-size: 1.3rem;
+  }
+
+  .perfil-img {
+    width: 100px;
+    height: 100px;
+  }
+
+  .perfil-datos input {
+    padding: 8px 10px;
+    font-size: 0.9rem;
+  }
+
+  .guardar-btn,
+  .volver-btn {
+    max-width: 160px;
+    padding: 8px 16px;
+    font-size: 0.85rem;
+  }
+}
+
+/* --- Estilo de la biografía --- */
+.perfil-textarea {
+  padding: 10px;
+  font-size: 0.9rem;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  background-color: #f6f6f6;
+  color: #333;
+  min-height: 80px;
+  resize: none;
+  transition: all 0.3s ease;
+}
+
+.perfil-textarea:focus {
+  border-color: #00bfa5;
+  background-color: #e0f2f1;
+  outline: none;
+}
+
+/* --- Agregar espacio entre los botones --- */
+button {
+  margin-top: 15px;
+}

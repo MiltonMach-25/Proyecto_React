@@ -1,0 +1,508 @@
+/* ============================================================
+   🌿 ESTILO ELEGANTE PARA PANEL ADMINISTRATIVO
+   ============================================================ */
+
+.admin-container {
+  padding: 40px;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #c8f3f5, #b3e7e9);
+  animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* 🔥 TÍTULO PRINCIPAL */
+.titulo-admin {
+  font-size: 42px;
+  font-weight: 800;
+  text-align: center;
+  color: #045349;
+  text-shadow: 1px 1px 5px #00000020;
+  margin-bottom: 25px;
+}
+
+/* 🔥 BOTÓN CREAR */
+.btn-crear {
+  background: #1db954;
+  color: white;
+  padding: 14px 22px;
+  border: none;
+  border-radius: 25px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  display: block;
+  margin: 0 auto 25px auto;
+  transition: 0.2s ease;
+}
+
+.btn-crear:hover {
+  background: #159b44;
+  transform: scale(1.05);
+}
+
+/* ============================================================
+   🌿 TABLA
+   ============================================================ */
+
+.tabla-container {
+  background: rgba(255, 255, 255, 0.4);
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px #00000030;
+  backdrop-filter: blur(5px);
+}
+
+.tabla {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.tabla thead {
+  background: #045349;
+  color: white;
+}
+
+.tabla th, .tabla td {
+  padding: 15px;
+  text-align: center;
+  font-size: 16px;
+}
+
+.tabla tbody tr {
+  transition: 0.2s ease;
+}
+
+.tabla tbody tr:hover {
+  background: rgba(0, 0, 0, 0.06);
+}
+
+/* Mini imagen */
+.mini-img {
+  width: 60px;
+  height: 60px;
+  border-radius: 10px;
+  object-fit: cover;
+  box-shadow: 0 4px 12px #00000030;
+}
+
+/* ============================================================
+   🌿 BOTONES DE ACCIONES
+   ============================================================ */
+
+.btn-editar {
+  background: #0077cc;
+  color: white;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 15px;
+  margin-right: 5px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.btn-editar:hover {
+  background: #005fa3;
+  transform: scale(1.06);
+}
+
+.btn-eliminar {
+  background: #d9363e;
+  color: white;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.btn-eliminar:hover {
+  background: #b52c33;
+  transform: scale(1.06);
+}
+
+/* ============================================================
+   🌿 MODAL
+   ============================================================ */
+
+.modal-fondo {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.45);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  backdrop-filter: blur(3px);
+  animation: aparecer 0.3s ease;
+}
+
+@keyframes aparecer {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.modal {
+  background: #ffffff;
+  width: 420px;
+  padding: 30px;
+  border-radius: 25px;
+  box-shadow: 0 6px 25px #00000050;
+  animation: pop 0.2s ease;
+}
+
+@keyframes pop {
+  from { transform: scale(0.9); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.modal h3 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #045349;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.modal input,
+.modal textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 14px;
+  border: 1px solid #aaa;
+  font-size: 16px;
+  outline: none;
+  transition: 0.2s ease;
+}
+
+.modal input:focus,
+.modal textarea:focus {
+  border-color: #1db954;
+  box-shadow: 0 0 8px #1db95460;
+}
+
+textarea {
+  resize: none;
+  height: 100px;
+}
+
+.modal-botones {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.btn-guardar {
+  background: #1db954;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.btn-guardar:hover {
+  background: #159b44;
+  transform: scale(1.05);
+}
+
+.btn-cerrar {
+  background: #777;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.btn-cerrar:hover {
+  background: #555;
+  transform: scale(1.05);
+}
+
+/* ============================================================
+   🌿 RESPONSIVE
+   ============================================================ */
+
+@media (max-width: 600px) {
+
+  .modal {
+    width: 90%;
+  }
+
+  .tabla th, .tabla td {
+    font-size: 13px;
+    padding: 8px;
+  }
+
+  .mini-img {
+    width: 45px;
+    height: 45px;
+  }
+
+  .btn-editar, .btn-eliminar {
+    padding: 6px 10px;
+    font-size: 12px;
+  }
+}
+
+/* ============================================================
+   🌿 ESTILO PARA LAS MEDITACIONES (PÁGINA PRINCIPAL)
+   ============================================================ */
+
+.meditaciones-container {
+  display: flex;
+  justify-content: space-between;
+  padding: 40px;
+  background: linear-gradient(135deg, #c8f3f5, #b3e7e9);
+  min-height: 100vh;
+  gap: 40px;
+}
+
+/* === PANEL IZQUIERDO === */
+.left-panel {
+  width: 40%;
+  background: rgba(255, 255, 255, 0.35);
+  padding: 40px;
+  border-radius: 25px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  animation: fadeIn 0.6s ease;
+}
+
+.left-title {
+  font-size: 46px;
+  font-weight: 900;
+  color: #045349;
+  margin-bottom: 20px;
+  text-shadow: 1px 1px 3px #00000020;
+}
+
+.left-description {
+  font-size: 20px;
+  color: #0a6d63;
+  line-height: 1.5;
+  margin-bottom: 30px;
+}
+
+/* Imagen agregada */
+.hero-image {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 20px;
+  margin-bottom: 25px;
+  box-shadow: 0 6px 20px #00000030;
+}
+
+/* Animación del panel */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* === PANEL DERECHO === */
+.right-panel {
+  width: 60%;
+  text-align: center;
+}
+
+/* === BOTÓN VOLVER === */
+.volver {
+  background: #1db954;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 25px;
+  font-size: 17px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-bottom: 25px;
+  transition: 0.2s ease;
+}
+
+.volver:hover {
+  background: #159b44;
+}
+
+.titulo {
+  font-size: 48px;
+  font-weight: 800;
+  margin-bottom: 30px;
+  color: #ffffff;
+  text-shadow: 2px 2px 10px #0005;
+}
+
+/* === GRID DE TARJETAS === */
+.cards-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+/* === TARJETA === */
+.card {
+  background: #121212;
+  border-radius: 18px;
+  padding: 12px;
+  box-shadow: 0 4px 14px #00000070;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 20px #00000080;
+}
+
+/* === IMAGEN DE TARJETA === */
+.card img {
+  width: 100%;
+  height: 120px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+/* === TÍTULO DE LA TARJETA === */
+.card h3 {
+  font-size: 18px;
+  font-weight: 700;
+  margin: 12px 0;
+  color: #ffffff; /* Blanco para el título */
+}
+
+/* === DESCRIPCIÓN DE LA TARJETA === */
+.card p {
+  font-size: 14px;  /* Ajusté un poco el tamaño para mejor legibilidad */
+  color: #d1d1d1;  /* Color gris claro para la descripción */
+  margin-bottom: 15px;
+  line-height: 1.5;
+}
+
+/* === AUDIO DE LA TARJETA === */
+.card audio {
+  width: 100%;
+  border-radius: 10px;
+  outline: none;
+  margin-top: 5px;
+  display: block;
+}
+
+/* =====================================================
+   🔥 RESPONSIVE DESIGN - TABLETS
+   ===================================================== */
+@media (max-width: 1024px) {
+  .meditaciones-container {
+    flex-direction: column;
+    padding: 25px;
+  }
+
+  .left-panel,
+  .right-panel {
+    width: 100%;
+  }
+
+  .left-title {
+    font-size: 40px;
+  }
+
+  .titulo {
+    font-size: 40px;
+  }
+
+  .cards-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* =====================================================
+   🔥 RESPONSIVE DESIGN - CELULARES GRANDES
+   ===================================================== */
+@media (max-width: 768px) {
+  .left-title {
+    font-size: 32px;
+  }
+
+  .left-description {
+    font-size: 18px;
+  }
+
+  .titulo {
+    font-size: 32px;
+  }
+
+  .cards-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+  }
+
+  .card img {
+    height: 110px;
+  }
+}
+
+/* =====================================================
+   🔥 RESPONSIVE DESIGN - CELULARES PEQUEÑOS
+   ===================================================== */
+@media (max-width: 480px) {
+  .meditaciones-container {
+    padding: 15px;
+    gap: 20px;
+  }
+
+  .left-title {
+    font-size: 26px;
+  }
+
+  .left-description {
+    font-size: 16px;
+  }
+
+  .hero-image {
+    height: 180px;
+  }
+
+  .titulo {
+    font-size: 26px;
+  }
+
+  .cards-container {
+    grid-template-columns: repeat(1, 1fr);
+  }
+
+  .card img {
+    height: 130px;
+  }
+}
+
+/* ================================
+   BOTÓN VOLVER A PANEL RELAXIFY
+   ================================ */
+.btn-volver-relaxify {
+  background: linear-gradient(135deg, #0d9488, #0f766e);
+  color: white;
+  padding: 12px 28px;
+  border: none;
+  border-radius: 30px;
+  font-size: 17px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+  transition: 0.25s ease;
+}
+
+.btn-volver-relaxify:hover {
+  background: linear-gradient(135deg, #0f766e, #115e59);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.35);
+}

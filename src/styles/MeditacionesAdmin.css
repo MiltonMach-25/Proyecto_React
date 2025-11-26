@@ -1,0 +1,96 @@
+/* ================================
+   MODAL Y FORMULARIO
+============================== */
+
+/* Fondo del modal */
+.modal-fondo {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  backdrop-filter: blur(3px);
+}
+
+/* Modal */
+.modal {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 20px;
+  width: 500px;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Centra todo dentro del modal */
+  justify-content: center;
+}
+
+/* Estilo para inputs y textareas dentro del modal */
+.modal input,
+.modal textarea {
+  width: 100%; /* Asegura que ocupen el 100% del ancho disponible */
+  max-width: 400px; /* Limita el ancho de los inputs */
+  padding: 12px;
+  margin: 12px 0; /* Espaciado entre los campos */
+  border-radius: 14px;
+  border: 1px solid #aaa;
+  font-size: 16px;
+  outline: none;
+  transition: 0.2s ease;
+}
+
+/* Estilo cuando un campo de entrada está enfocado */
+.modal input:focus,
+.modal textarea:focus {
+  border-color: #1db954;
+  box-shadow: 0 0 8px #1db95460;
+}
+
+/* Para el textarea, hacer que no se pueda redimensionar */
+textarea {
+  resize: none;
+  height: 100px;
+}
+
+/* Botones dentro del modal */
+.modal-botones {
+  display: flex;
+  justify-content: space-between;
+  width: 100%; /* Asegura que los botones estén alineados */
+  max-width: 400px; /* Limita el ancho de los botones */
+}
+
+.btn-guardar {
+  background: #1db954;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.btn-guardar:hover {
+  background: #159b44;
+  transform: scale(1.05);
+}
+
+.btn-cerrar {
+  background: #777;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.btn-cerrar:hover {
+  background: #555;
+  transform: scale(1.05);
+}

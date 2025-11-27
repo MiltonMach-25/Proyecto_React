@@ -1,0 +1,78 @@
+/* Fondo general */
+.zona-social-container {
+  background-color: #000;
+  min-height: 100vh;
+  color: white;
+  text-align: center;
+  padding: 30px;
+}
+
+/* Título */
+.titulo-zona {
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+  color: #e0e0e0;
+}
+
+/* Grid de tarjetas */
+.usuarios-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+/* Tarjeta */
+.usuario-card {
+  background-color: #111;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0px 0px 10px rgba(255,255,255,0.15);
+  transition: transform 0.2s;
+}
+
+.usuario-card:hover {
+  transform: scale(1.05);
+}
+
+/* Imagen */
+.usuario-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #444;
+  margin-bottom: 10px;
+}
+
+/* Nombre */
+.usuario-nombre {
+  font-size: 1.3rem;
+  color: white;
+  margin: 5px 0;
+}
+
+/* Biografía */
+.usuario-bio {
+  font-size: 0.95rem;
+  color: silver;
+  margin-top: 5px;
+  white-space: pre-line;
+}
+.btn-volver {
+  background-color: #111;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: 1px solid white;
+  font-size: 16px;
+  margin-bottom: 20px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.btn-volver:hover {
+  background-color: white;
+  color: black;
+  border-color: black;
+}

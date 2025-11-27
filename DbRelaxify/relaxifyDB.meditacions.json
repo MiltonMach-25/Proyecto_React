@@ -1,0 +1,50 @@
+[{
+  "_id": {
+    "$oid": "69239520c3f5430e03c8a91a"
+  },
+  "titulo": "Relaja tu mente",
+  "descripcion": "libera la tensión brother",
+  "imagenUrl": "https://i0.wp.com/hammamalandalus.com/blog/wp-content/uploads/como-relajar-la-mente-y-no-pensar-en-nada.jpg?fit=1200%2C800&ssl=1",
+  "audioUrl": "https://raw.githubusercontent.com/kevynbarragan/Relaxify/b1b0487759f8946e1f9600712b9923f7f1f89db3/rel1.mp3",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69239acdc3f5430e03c8a93a"
+  },
+  "titulo": "Relaxx-off",
+  "descripcion": "Relajate",
+  "imagenUrl": "https://s3.abcstatics.com/media/bienestar/2020/03/13/gato-dormir-bien-nordico-kwtB--620x349@abc.jpg",
+  "audioUrl": "https://raw.githubusercontent.com/kevynbarragan/Relaxify/b1b0487759f8946e1f9600712b9923f7f1f89db3/rel2.mp3",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69239af1c3f5430e03c8a93d"
+  },
+  "titulo": "Modo Conductor",
+  "descripcion": "conduce relaxyng",
+  "imagenUrl": "https://pbs.twimg.com/media/C6kmVqqXAAEaO4E.jpg",
+  "audioUrl": "https://raw.githubusercontent.com/kevynbarragan/Relaxify/b1b0487759f8946e1f9600712b9923f7f1f89db3/rel3.mp3",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69272aa968bd80007a2849db"
+  },
+  "titulo": "canion relajante",
+  "descripcion": "relajate",
+  "imagenUrl": "dfghvjb",
+  "audioUrl": "",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69272afc68bd80007a2849ee"
+  },
+  "titulo": "xfdghjfghdgh",
+  "descripcion": "dghdfg",
+  "imagenUrl": "",
+  "audioUrl": "",
+  "__v": 0
+}]

@@ -1,0 +1,55 @@
+Base de datos: relaxifyDB
+Colecciones incluidas:
+- usuarios
+- meditaciones
+
+Formato: JSON exportado desde MongoDB Compass.
+
+recomendaciones para importar
+
+Crea la base vacía en MongoDB con el nombre:
+
+relaxifyDB
+
+
+Dentro de esa base, importa las colecciones que tú le entregaste:
+
+usuarios.json
+
+meditaciones.json
+
+
+Para importar los archivos en otra máquina utilizando MongoDB Compass, siga los pasos:
+
+Abrir MongoDB Compass
+
+Crear o seleccionar una base de datos con el nombre: relaxifyDB
+
+Seleccionar la colección (por ejemplo, usuarios)
+
+Click en Import Data
+
+Seleccionar el archivo correspondiente (usuarios.json)
+
+Formato: JSON (Relaxed Extended)
+
+Repetir el proceso con la colección meditacions
+
+📌 Asegúrese de usar el formato Extended JSON (Relaxed) para evitar errores en ObjectId, fechas, etc.
+
+Notas técnicas especiales
+
+La colección usuarios contiene contraseñas encriptadas con bcrypt, por lo que no pueden ser leídas de forma directa.
+
+Los campos de imágenes de perfil están almacenados como Base64, lo cual permite mantener las imágenes sin necesidad de archivos físicos.
+
+La colección meditacions almacena información sobre las meditaciones creadas, con sus rutas, descripciones e imágenes.
+
+📞 Contacto y soporte
+
+Para consultas sobre la estructura o importación de la base de datos puede comunicarse con el desarrollador del proyecto.
+
+📧 Nombre del desarrollador (estudiante): Jhon Kevyn Barragan Vasquez - Id 912409
+💻 Proyecto académico de desarrollo web con React + Node.js + MongoDB.
+
+esto lo implemento el dia 26/11/2025, agrego este texto y base de datos de mongodb compass
